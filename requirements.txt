@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+# these are used to read pdf doc
+pypdf
+pymupdf
+#embedding model
+sentence-transformers    #available in huggingface
+faiss-cpu                # vector store
+chromadb                 # vector store
+
+openai
+python-dotenv
